@@ -1,0 +1,9 @@
+# Allowlist of files published to truckerstarterkit.com by `wrangler deploy`.
+# The asset directory is the repo root, so everything else here (notes, drafts,
+# scripts, tooling) must stay unpublished. Add a `!path` line for any new public file.
+*
+!index.html
+!robots.txt
+!sitemap.xml
+!icons/
+!icons/**
