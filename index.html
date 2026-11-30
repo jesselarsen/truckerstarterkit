@@ -104,6 +104,66 @@
             padding: 20px 20px 60px;
         }
 
+        /* Affiliate notice, intro, and FAQ */
+        .affiliate-notice {
+            max-width: 900px;
+            margin: 16px auto 0;
+            padding: 0 16px;
+            text-align: center;
+            font-size: 0.95em;
+            color: #444;
+        }
+
+        .intro-card,
+        .faq-item {
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+        }
+
+        .intro-card {
+            max-width: 900px;
+            margin: 2rem auto 0;
+            padding: 30px;
+        }
+
+        .intro-card h2 {
+            font-family: 'DM Sans', sans-serif;
+            font-size: 1.6em;
+            font-weight: 900;
+            color: #1B365D;
+            margin-bottom: 12px;
+        }
+
+        .intro-card p,
+        .faq-item p {
+            font-family: 'Fira Sans', sans-serif;
+            font-size: 1.05em;
+            line-height: 1.8;
+            color: #555;
+        }
+
+        .intro-card p + p {
+            margin-top: 1rem;
+        }
+
+        .faq {
+            max-width: 900px;
+            margin: 60px auto 0;
+        }
+
+        .faq-item {
+            padding: 24px 30px;
+            margin-top: 20px;
+        }
+
+        .faq-item h3 {
+            font-family: 'DM Sans', sans-serif;
+            font-size: 1.2em;
+            color: #1B365D;
+            margin-bottom: 8px;
+        }
+
         /* Product Grid */
         .grid-heading {
             font-family: 'DM Sans', sans-serif;
@@ -282,6 +342,15 @@
             .grid-heading {
                 font-size: 1.5em;
                 margin-top: 0;
+            }
+
+            .intro-card {
+                margin: 1.5rem 15px 0;
+                padding: 20px;
+            }
+
+            .faq-item {
+                padding: 20px;
             }
 
             .product-grid {
@@ -696,6 +765,55 @@
     }
     </script>
 
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What should a new truck driver buy first?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Start with what keeps you legal and safe: your state's CDL manual and practice tests, a rechargeable headlamp for walk-arounds in the dark, and insulated gloves for fueling and chaining up in bad weather. Comfort upgrades like a better mattress can come next, but don't wait long. Quality sleep is crucial for safe driving."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is the factory sleeper mattress good enough?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not in my experience. I ditched mine after one week on the road. If you drive solo, stack the factory mattress on the upper bunk and use a quality mattress and proper bedding below. After 14+ hours over the road, good sleep isn't a luxury."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which tools help most with pre-trip inspections?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A hands-free headlamp for early-morning walk-arounds, a tire thumper to check tires and pry rocks out of the treads, and a portable inflator that shuts off at your set PSI. A folding step stool makes fluid checks easier on your back."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I make a sleeper cab feel like home?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Small things add up: a lidded waste basket that locks in odors, motion-sensing lights for the dark corners, a single-serve coffee maker, and audiobooks or podcasts for the long stretches."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you earn money from these recommendations?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Most links go to Amazon, and as an Amazon Associate I earn from qualifying purchases at no extra cost to you. Every item on this list is gear I use in my own rig."
+          }
+        }
+      ]
+    }
+    </script>
+
     <!-- Microsoft Clarity -->
     <script type="text/javascript">
     (function(c,l,a,r,i,t,y){
@@ -714,6 +832,15 @@
         <p>Hand-picked equipment to make your time on the road safer, more comfortable, and more productive.</p>
         <p class="trust-signal">&#10003; A road-tested toolkit recommended by a veteran Class A CDL driver</p>
     </header>
+
+    <p class="affiliate-notice">Heads up: product links on this page are affiliate links. As an Amazon Associate I earn from qualifying purchases, at no extra cost to you.</p>
+
+    <section class="intro-card">
+        <h2>What Goes in a Trucker Starter Kit?</h2>
+            <p>Your first weeks over the road teach you fast what the truck didn't come with. A good trucker starter kit covers those gaps: light for pre-trips in the dark, tools for ice, chains, and tire checks, and the comforts that make a sleeper cab livable for weeks at a time.</p>
+            <p>This truck driver starter kit is the gear I actually carry. Every item earned its spot by solving a real problem on the road, from passing the CDL written exam to getting decent sleep after a full day of hauling cargo. If you're a new truck driver putting together your first starter pack, start here. If you've been driving a while, you'll probably find an upgrade or two.</p>
+            <p>The list runs roughly in the order you'll need it: study for the exam, handle your inspections and the weather, then set up your cab so it feels like home.</p>
+    </section>
 
     <!-- Main Content -->
     <!-- Curator -->
@@ -990,6 +1117,30 @@
 
             <!-- end product list-->
         </div>
+
+        <section class="faq">
+            <h2 class="grid-heading">New Driver FAQ</h2>
+            <div class="faq-item">
+                <h3>What should a new truck driver buy first?</h3>
+                <p>Start with what keeps you legal and safe: your state's CDL manual and practice tests, a rechargeable headlamp for walk-arounds in the dark, and insulated gloves for fueling and chaining up in bad weather. Comfort upgrades like a better mattress can come next, but don't wait long. Quality sleep is crucial for safe driving.</p>
+            </div>
+            <div class="faq-item">
+                <h3>Is the factory sleeper mattress good enough?</h3>
+                <p>Not in my experience. I ditched mine after one week on the road. If you drive solo, stack the factory mattress on the upper bunk and use a quality mattress and proper bedding below. After 14+ hours over the road, good sleep isn't a luxury.</p>
+            </div>
+            <div class="faq-item">
+                <h3>Which tools help most with pre-trip inspections?</h3>
+                <p>A hands-free headlamp for early-morning walk-arounds, a tire thumper to check tires and pry rocks out of the treads, and a portable inflator that shuts off at your set PSI. A folding step stool makes fluid checks easier on your back.</p>
+            </div>
+            <div class="faq-item">
+                <h3>How do I make a sleeper cab feel like home?</h3>
+                <p>Small things add up: a lidded waste basket that locks in odors, motion-sensing lights for the dark corners, a single-serve coffee maker, and audiobooks or podcasts for the long stretches.</p>
+            </div>
+            <div class="faq-item">
+                <h3>Do you earn money from these recommendations?</h3>
+                <p>Yes. Most links go to Amazon, and as an Amazon Associate I earn from qualifying purchases at no extra cost to you. Every item on this list is gear I use in my own rig.</p>
+            </div>
+        </section>
     </div>
 
     <!-- Footer -->
