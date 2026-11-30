@@ -1,11 +1,12 @@
 {
   "name": "truckerstarterkit",
   "compatibility_date": "2025-08-07",
+  // www is redirected to the apex by the separate www-redirect Worker.
   "routes": [
-    { "pattern": "truckerstarterkit.com/*", "zone_name": "truckerstarterkit.com" },
-    { "pattern": "www.truckerstarterkit.com/*", "zone_name": "truckerstarterkit.com" }
+    { "pattern": "truckerstarterkit.com/*", "zone_name": "truckerstarterkit.com" }
   ],
   "assets": {
-    "directory": "./"
+    "directory": "./",
+    "not_found_handling": "404-page"
   }
 }

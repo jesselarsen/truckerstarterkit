@@ -1,0 +1,11 @@
+{
+  // Permanently redirects www.truckerstarterkit.com to the canonical apex domain.
+  // Deploy from this folder: npx wrangler deploy
+  "name": "truckerstarterkit-www-redirect",
+  "main": "redirect-to-apex.js",
+  "compatibility_date": "2025-08-07",
+  "workers_dev": false,
+  "routes": [
+    { "pattern": "www.truckerstarterkit.com/*", "zone_name": "truckerstarterkit.com" }
+  ]
+}
